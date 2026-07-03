@@ -4,10 +4,8 @@ import os
 
 app = Flask(__name__)
 
-# ---- КОНФИГУРАЦИЯ (обязательно замените) ----
 BOT_TOKEN = "8938774818:AAFlDhE4eFRWZHb7mYXzTiUjQXs4QXlZPXM"
 DEFAULT_CHAT_ID = "1457285528"
-# -----------------------------------------------
 
 @app.route('/send', methods=['POST'])
 def send_message():
